@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+  --jostFont : "Jost", sans-serif;
+  --white : #ffffff;
+  --black : #000000 ; 
+  --accent : #00D4FF ; 
+  --grad : linear-gradient(to bottom right , #65E5FF 0% , #009DFF 100%) ; 
+  --hightEqual : -webkit-fill-available;
+  --colGreen : #05DF72 ; 
+  --cardOneBack : #232326 ; 
+  --cardTwoBack : #35363C ; 
+  --innerCard : #35363C ; 
+  --accentYellow : #FFCC00 ; 
+  --opacityTxtColor : #919192 ; 
+}
+
+.date_picker_main > input::-webkit-calendar-picker-indicator {
+    filter: brightness(0) saturate(100%) invert(72%) sepia(41%) saturate(4607%) hue-rotate(147deg) brightness(101%) contrast(104%);
+  cursor: pointer;
+}
+
+.date_place_txt{
+    font-family: var(--jostFont);
+    font-weight: 400;
+}
+
+.date_picker_main{
+    cursor: pointer;
+}
+
+/* tab common  */
+
+.common_tab_Wrp {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0 !important;
+    gap: 10px;
+}
+
+.common_tab_Wrp .govr_tab_btn{
+    border: none;
+    padding: 6px 15px;
+    border-radius: 100px;
+    background: var(--cardOneBack);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-family: var(--InterFont);
+    font-weight: 400;
+    border: 1px solid var(--cardOneBack);
+}
+
+.common_tab_Wrp .govr_tab_btn:hover{
+    background: transparent;
+    color: var(--white);
+    border: 1px solid var(--accent);
+}
+
+.common_tab_Wrp .active.govr_tab_btn{
+    background: linear-gradient(to right bottom , #65E5FF 0% , #009DFF 100%);
+    color: var(--black);
+    border: 1px solid var(--accent);
+}
+
+@media(max-width:1650px){
+  .common_tab_Wrp .govr_tab_btn{
+    padding: 7px 16px;
+    gap: 25px;
+    font-size: 15px;
+  }
+}
+
+@media(max-width:1400px){
+  .common_tab_Wrp .govr_tab_btn {
+    padding: 7px 16px;
+    font-size: 14px;
+  }
+}
+
+@media(max-width:992px){
+  .common_tab_Wrp .govr_tab_btn{
+    font-size: 14px;
+  }
+  .cmmn_popup_box{
+    width: 90% !important;
+  }
+}
+
+@media(max-width:768px){
+  .common_tab_Wrp{
+    gap: 15px 10px;
+  }
+  .vtng_bdy_linemain{
+    height: 13px !important;
+  }
+}
+
+@media(max-width:576px){
+  .fundRnd_navtab{
+    flex-direction: column;
+  }
+  .fundRnd_navLink{
+    width: 100% !important;
+  }
+  .fundRnd_navItem{
+    width: 100% !important;
+  }
+  .cmn_popup_wrp{
+    padding-top: 40px;
+  }
+  .fundRund_cls {
+    bottom: initial !important;
+    top: -46px !important;
+  }
+  .fundRnd_tabOne_btn > span,.fundRnd_tabThree_btn > span{
+    text-align: center;
+  }
+  .fundRnd_tabOne_btn{
+    font-size: 14px !important;
+  }
+  .cmmn_popup_header > h3{
+    font-size: 21px !important;
+  }
+  .fundRnd_tabOne_main > img {
+    width: 81px !important;
+    height: 81px !important;
+  }
+  .tabCnt_serch{
+    width: 100% !important;
+  }
+  .fundRnd_deligt_wrp{
+    flex-wrap: wrap !important;
+    justify-content: center;
+  }
+    .votng_popup_wrp{
+    height: 500px;
+    overflow: scroll;
+  }
+  .votng_popup_wrp::-webkit-scrollbar{
+    display: none;
+  }
+  .votngPopup_cls {
+    top: -46px !important;
+  }
+  .vtng_bdy_row{
+    flex-direction: column !important;
+  }
+  .vtng_bdy_col{
+    width: 100% !important;
+  }
+  .vots_decp_main{
+    flex-wrap: wrap !important;
+  }
+  .vots_btnWrp{
+    flex-wrap: wrap ;
+  }
+  .vots_btn_itm{
+    width: 100% !important;
+  }
+    .fundRunf_wrp_popup{
+    height: 500px !important;
+    overflow: auto !important;
+  }
+  .fundRunf_wrp_popup::-webkit-scrollbar{
+    display: none !important;
+  }
+}
+
+@media(max-width:450px){
+  .cmmn_form_inputRow{
+    flex-direction: column;
+  }
+  .cmmn_form_inputRow > .cmmn_form_input{
+    width: 100% !important;
+  }
+  .cmmn_form_popWrp {
+    height: 500px;
+    overflow: scroll;
+  }
+  .cmmn_form_popWrp::-webkit-scrollbar{
+    display: none;
+  }
+  .vtng_bdy_linetop > h5{
+    font-size: 14px !important;
+  }
+  .fundRnd_deligt_main{
+    padding: 24px 10px 33px !important;
+  }
+  .fundRnd_deligt_main > img {
+    width: 81px !important;
+    height: 81px !important;
+  }
+}

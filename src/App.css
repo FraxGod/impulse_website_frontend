@@ -1,0 +1,473 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+:root {
+  --headerHeight : 65px
+}
+
+a{
+  text-decoration: none;
+}
+
+:root{
+  --jostFont : "Jost", sans-serif;
+}
+
+.common_page_main{
+  background: #161618;
+  /* height: 100vh; */
+}
+
+.common_page_container{
+  max-width: 1650px;
+  margin: auto;
+  padding: 0 40px;
+}
+
+:root{
+  --jostFont : "Jost", sans-serif;
+  --white : #ffffff;
+  --black : #000000 ; 
+  --accent : #00D4FF ; 
+  --grad : linear-gradient(to bottom right , #65E5FF 0% , #009DFF 100%) ; 
+  --hightEqual : -webkit-fill-available;
+  --colGreen : #05DF72 ; 
+  --cardOneBack : #232326 ; 
+  --cardTwoBack : #35363C ; 
+  --innerCard : #35363C ; 
+  --accentYellow : #FFCC00 ; 
+  --opacityTxtColor : #919192 ; 
+}
+
+/* common start */
+
+.all_cmmn_head{
+    font-family: var(--jostFont);
+    font-weight: bold;
+    font-size: 40px;
+    color: var(--white);
+    margin-bottom: 16px;
+    line-height: 58px;
+}
+
+.all_cmmn_para{
+    font-family: var(--jostFont);
+    color: var(--white);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 26px;
+}
+
+.all_cmmn_subhead{
+    font-family: var(--jostFont);
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--white);
+    line-height: 35px;
+}
+
+.all_cmmn_subpara{
+    font-family: var(--jostFont);
+    color: var(--white);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 26px;
+}
+
+.colGreenTxtcl{
+    color: #05DF72 !important;
+}
+
+
+.all_cmmn_sct{
+    padding: 0px 80px 0px;
+}
+
+.all_cmmn_wrp{
+    max-width: 1650px;
+    margin: auto;
+}
+
+.all_page_cntWrp{
+    padding-top: 130px;
+    padding-bottom: 120px;
+}
+
+.all_head_wrp > p {
+  max-width: 633px;
+}
+
+.back_wrp{
+  margin-top: 10px !important;
+}
+
+.cmmn_top_backBtn{
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: 18px;
+  font-weight: 500;
+  font-family: var(--jostFont);
+  color: var(--accent);
+  margin-bottom: 17px;
+  cursor: pointer;
+  width: max-content;
+}
+
+.cmmn_top_backBtn > span {
+  font-size: 27px;
+  position: relative;
+  bottom: 4px;
+}
+
+/* common end */
+
+.lnd_frmSlect input ,.cmmn_form_select input {
+  color: white !important;
+}
+
+.serch_input{
+  width: 100% !important;
+}
+
+
+/* Connect wallet */
+
+.bot_modal_box {
+  width: 500px;
+  border: none;
+  height: max-content;
+  min-height: max-content;
+  outline: none;
+box-shadow: none;
+}
+
+.empty-center{
+  justify-content: center !important;
+  align-items: center !important;
+}
+.disconnect-tooltip {
+  visibility: hidden;
+     background-color: var(--accent);
+
+  color: #000;
+  text-align: center;
+      height: 40px;
+      width: max-content;
+    padding: 5px 20px;
+  position: absolute;
+  left: 50%;
+  top: 0px;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-size: 16px;
+  z-index: 10;
+   display: flex;
+    align-items: center;
+    border-radius: 57px;
+    width: max-content;
+    margin-left: 15px;
+
+  
+}
+
+.wallet-container:hover .disconnect-tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+
+
+.wallet-container {
+  position: relative;
+  display: inline-block;
+  padding: 8px 12px;
+  color:  var(--accent);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.wallet-container:hover {
+visibility: hidden;
+}
+
+.wallet-container:hover .disconnect-tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+.bot_modal_bodynew{
+    width: 589px;
+    height: max-content;
+    padding: 34px 27px 51px 34px;
+    border-radius: 14.7px;
+    /* border: solid 0.7px #85888f; */
+    background-color: var(--cardTwoBack);;
+}
+
+.wallet_connect_popup > h4{
+  font-size: 17.7px;
+  font-weight: bold;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  color: #fff;
+  margin-bottom: 0;
+}
+
+.wallet_connect_popup > span{
+   width: 20px;
+  height: 20px;
+  /* background-color: #162744; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+.wallet_connect_popup > span > svg{
+  color: #fff;
+  font-size: 18px;
+}
+
+.close_icon{
+  cursor: pointer;
+}
+
+.wallet_multiple > .container-fluid > .row{
+    display: flex;
+    gap: 22px;
+}
+
+.wallet_multiple >  h6{
+   opacity: 0.5;
+  font-size: 14px;
+  font-weight: 300;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: left;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.wallet_multipleseparate{
+     padding: 10px 10px 9px 12px;
+  border-radius: 6.9px;
+  background-color: var(--cardOneBack);;
+  display: flex;
+  width: 47%;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.wallet_multipleseparate > img{
+  width: 34px;
+  height: 34px;
+}
+.wallet_multipleseparate > h5{
+  font-size: 16px;
+  font-weight: normal;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 0;
+}
+
+.wallet_connect_popup{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.bot_modal_body .css-19kzrtu{
+  padding: 0px !important;
+}
+.bot_modal_body .css-1xp5r68-MuiFormControl-root-MuiTextField-root{
+width: 100%;
+}
+
+.milestone_row{
+display:flex;
+gap:16px;
+align-items:flex-end;
+margin-bottom:20px;
+}
+
+.milestone_row .cmmn_form_input{
+flex:1;
+}
+
+.milestone_remove_btn{
+display:flex;
+align-items:flex-end;
+padding-bottom:2px;
+}
+
+.remove_btn{
+height:46px;
+padding:0 18px;
+border:none;
+background:#ff4d4f;
+color:#fff;
+border-radius:8px;
+cursor:pointer;
+font-size:14px;
+margin-top: 34px;
+}
+
+.remove_btn:hover{
+background:#e63946;
+}
+
+.addMilestone_wrapper{
+margin-top:10px;
+}
+
+.addMilestone_btn{
+padding:10px 16px;
+border:1px dashed #777;
+background:transparent;
+color:#fff;
+border-radius:6px;
+cursor:pointer;
+font-size:14px;
+}
+
+.addMilestone_btn:hover{
+border-color:#00c2ff;
+color:#00c2ff;
+}
+
+/* media query */
+
+
+
+
+@media(max-width:1650px){
+  .all_cmmn_sct{
+    padding: 0px 50px 0px !important;
+  }
+  .all_cmmn_head{
+    font-size: 37px !important;
+  }
+  .all_cmmn_subhead{
+    font-size: 23px !important;
+  }
+}
+
+@media(max-width:1400px){
+  .all_cmmn_head{
+    font-size: 35px !important;
+  }
+  .all_cmmn_para{
+    font-size: 16px !important;
+  }
+  .all_cmmn_subhead {
+    font-size: 22px !important;
+  }
+}
+
+@media(max-width:1200px){
+  .all_cmmn_head {
+    font-size: 32px !important;
+    line-height: 47px;
+  }
+  .all_cmmn_subhead {
+    font-size: 20px !important;
+  }
+  .cmmn_top_backBtn {
+    font-size: 17px;
+  }
+   .bot_modal_boxheader{
+    width: 589px;
+  }
+  .bot_modal_boxheader .bot_modal_bodynew{
+    width: 100%;
+  }
+}
+
+@media(max-width:992px){
+  .all_cmmn_sct {
+    padding: 0px 40px 0px !important;
+  }
+}
+
+@media(max-width:768px){
+  .all_cmmn_subhead {
+    font-size: 19px !important;
+  }
+  .all_cmmn_head {
+    font-size: 29px !important;
+    line-height: 44px;
+  }
+  .all_page_cntWrp{
+    padding-top: 115px;
+  }
+  .bot_modal_boxheader{
+    width: 500px;
+  }
+   .wallet_multipleseparate > h5{
+  font-size: 14px;
+}
+.wallet_multipleseparate{
+  gap: 4px;
+}
+}
+
+@media(max-width:576px){
+  .all_cmmn_sct{
+    padding: 0px 30px 0px !important;
+  }
+  .bot_modal_box {
+    width: 90%;
+  }
+  .all_cmmn_para {
+    font-size: 15px !important;
+    line-height: 23px;
+  }
+  .all_cmmn_head {
+    font-size: 28px !important;
+    line-height: 37px;
+  }
+  .cmmn_top_backBtn > span{
+    font-size: 25px;
+  }
+
+  .bot_modal_boxheader .bot_modal_bodynew{
+    height: 450px;
+    overflow: auto;
+  }
+
+  .bot_modal_boxheader{
+    box-shadow: none;
+  }
+
+  .bot_modal_boxheader .bot_modal_bodynew::-webkit-scrollbar{
+    display: none;
+  }
+
+}
+
+@media(max-width:450px){
+  .all_cmmn_sct{
+    padding: 0px 20px 0px !important;
+  } 
+   .wallet_multipleseparate{
+    width: 100%;
+  } 
+}
